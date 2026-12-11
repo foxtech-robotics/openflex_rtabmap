@@ -56,13 +56,11 @@ The [footprint generator](../tools/fit_robot_footprint.py) derives the outlines 
 
 ## Contact Us
 
-Chengdu Changshu Robot Co., Ltd.
+### FOXTECH
 
 | Contact | Information |
-| --- | --- |
-| Email | openarmrobot@gmail.com |
-| Phone / WeChat | +86-17746530375 |
-| Website | [openarmx.com](https://openarmx.com/) |
-| Documentation | [docs.openarmx.com](http://docs.openarmx.com/) |
-| Address | Tianjin Xiqing District, Daochao Robot Experience Base (City of Tomorrow), Tianjin Humanoid Robot Center |
-| Contact person | Mr. Wang |
+|---------|------|
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |

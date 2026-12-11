@@ -84,15 +84,12 @@ Use `motion_mode:=heading_forward` to keep the chassis facing along the route, o
 
 [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) (Apache-2.0), as declared in [package.xml](package.xml).
 
-## Contact Us
-
-Chengdu Changshu Robot Co., Ltd.
-
+## 📞 Contact Us
+### FOXTECH
 | Contact | Information |
-| --- | --- |
-| Email | openarmrobot@gmail.com |
-| Phone / WeChat | +86-17746530375 |
-| Website | [openarmx.com](https://openarmx.com/) |
-| Documentation | [docs.openarmx.com](http://docs.openarmx.com/) |
-| Address | Tianjin Xiqing District, Daochao Robot Experience Base (City of Tomorrow), Tianjin Humanoid Robot Center |
-| Contact person | Mr. Wang |
+|---------|------|
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |
+| 🛒 Get it | [Buy Now](https://store.foxtech.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [Learn More](https://www.foxtechrobotics.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |
